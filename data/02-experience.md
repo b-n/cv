@@ -30,7 +30,7 @@ I'll skip the AI checkbox and talk about tangible use. I treat it like any other
 
 - Pick the model for the task, not the most expensive default
 - Track spend, token usage, and keep on top of new models
-- Use open tooling like [**Crush**](https://github.com/charmbracelet/crush) (Charmbracelet) with open-weight providers
-  (e.g., **DeepInfra**)
+- Use open tooling like [Crush](https://github.com/charmbracelet/crush) (Charmbracelet) with open-weight providers
+  (e.g., [DeepInfra](https://deepinfra.com))
 - Know how to wield it to speed things up without compromising quality
 - Quality is about a human being able to review the outputs
