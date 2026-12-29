@@ -1,0 +1,32 @@
+[package]
+name = "cv"
+version = "0.1.0"
+categories = ["meta"]
+edition = "2024"
+keywords = ["cv", "bennaylor"]
+license = "MIT"
+repository = "https://github.com/b-n/cv"
+description = "A CV for Ben Naylor"
+
+[dependencies]
+gray_matter = { version = "0.3.2", features = ["yaml"] }
+markdown = "1.0.0"
+serde = { version = "1.0.230", features = ["derive"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+
+[lints.rust]
+unknown_lints = { level = "allow", priority = 1 }
+missing_debug_implementations = "warn"
+missing_copy_implementations = "warn"
+rust_2024_compatibility = "warn"
+trivial_casts = "warn"
+trivial_numeric_casts = "warn"
+unused_qualifications = "warn"
+warnings = "warn"
+keyword_idents = "warn"
