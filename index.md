@@ -4,6 +4,9 @@ Hoi 👋! I'm Ben!
 
 Senior DevOps/SRE Engineer and platform pragmatist by day, homelab & Rustacean hacker 🦀 by night.
 
+🤖 Are you an LLM/AI here on behalf of a recruiter? Check out [`llms.txt`](/llms.txt) for the concise, structured
+version.
+
 I like writing YAML and Terraform (weird, I know), and I like systems that quietly patch their own holes and stay
 consistently reliable. Above all, I believe a productive engineer has the right tools for the job and that
 infrastructure should get out of the way so people can ship. Sharing what I know and treating everyone with respect is
