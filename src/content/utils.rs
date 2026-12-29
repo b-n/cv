@@ -8,7 +8,9 @@ use markdown::mdast::Node;
 ///
 /// The parser locates the HTML nodes, so tags inside code spans, autolinks and
 /// prose are left alone; only the HTML nodes themselves are converted to text,
-/// keeping any text they wrap (e.g. the tenure lines).
+/// keeping any text they wrap (e.g. the tenure lines). An HTML block containing
+/// `only-print` is dropped entirely, as it is print-only; keep it free of blank
+/// lines so it stays a single node.
 ///
 /// # Panics
 ///
@@ -33,11 +35,12 @@ pub fn strip_tags(source: &str, path: &Path) -> String {
 fn collect_html(node: &Node, edits: &mut Vec<(usize, usize, String)>) {
     if let Node::Html(html) = node {
         if let Some(position) = node.position() {
-            edits.push((
-                position.start.offset,
-                position.end.offset,
-                strip_html_tags(&html.value),
-            ));
+            let replacement = if html.value.contains("only-print") {
+                String::new()
+            } else {
+                strip_html_tags(&html.value)
+            };
+            edits.push((position.start.offset, position.end.offset, replacement));
         }
         return;
     }
@@ -83,5 +86,13 @@ mod tests {
         assert!(!out.contains('<'), "{out}");
         assert!(out.contains("Amsterdam"), "{out}");
         assert!(out.contains("Mastodon"), "{out}");
+    }
+
+    #[test]
+    fn drops_only_print_content() {
+        let out = strip("keep\n\n<div class=\"only-print\">\nsecret\n</div>\n\nafter");
+        assert!(!out.contains("secret"), "{out}");
+        assert!(out.contains("keep"), "{out}");
+        assert!(out.contains("after"), "{out}");
     }
 }

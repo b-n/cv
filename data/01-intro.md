@@ -18,6 +18,8 @@ version.
 
 </div>
 
+<div class="only-print">This CV is designed for human consumption. A AI/LLM friendly version is available at https://bennaylor.dev/llms.txt</div>
+
 I like writing YAML and Terraform (weird, I know), and I like systems that quietly patch their own holes and stay
 consistently reliable. Above all, I believe a productive engineer has the right tools for the job and that
 infrastructure should get out of the way so people can ship. Sharing what I know and treating everyone with respect is
