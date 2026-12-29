@@ -2,57 +2,92 @@
 
 Hoi 👋! I'm Ben!
 
-Software Engineer and Dev ex enthusiast by day, Rustacean 🦀 hacker by night.
+Senior DevOps/SRE Engineer and platform pragmatist by day, homelab & Rustacean hacker 🦀 by night.
 
-I like writing code, but I like optimizing developer work flows even more. I have a firm belief that a productive
-engineer has the right tools for the job, and those tools should help them to do the things they are paid to do. I also
-happen to enjoy giving back to the open source realm.
+I like writing YAML and Terraform (weird, I know), and I like systems that quietly patch their own holes and stay
+consistently reliable. Above all, I believe a productive engineer has the right tools for the job and that
+infrastructure should get out of the way so people can ship. Sharing what I know and treating everyone with respect is
+what I hold close to my heart.
 
-I've worked on code bases of varying sizes and complexities, in the breadth of intertwined complex business logic with
-many compounding state machines, all the way to highly available micro services handling in the realms of 1000req/s. I
-always come back to finding ways to optimize work flows, and bringing engineers together in fun, new and creative ways
-to solve ~~problems~~ challenges.
+I've worked across the full spectrum of software: massive codebases and distributed monoliths through to microservices
+done "okay". From sprawling state machines to services that just need to render a record from a DB. I work best at
+reducing friction, making failure modes obvious, and bringing engineers together in practical, creative ways to solve
+~~problems~~ challenges.
 
 I am:
 
 - Born in New Zealand 🇳🇿
-- An EU permanent resident in The Netherlands 🇳🇱
+- A citizen of The Netherlands 🇳🇱
+- Pragmatic AI wielder—cost-aware, model-selective, not a token printer, and quality over slopity 🤖
+- Pragmatist at heart 💝
 - Open source enthusiast 🦄
 - Knowledge and technology sponge 🧽
-- A pragmatist at heart 💝
 - Active team member, needing a collaborative environment to be the most effective 💹
 
 👇You'll find more about the things I've done and do below
 
 ## Experience
 
-The main technologies that I use daily (since 2020) include (but aren't limited to): Ruby, Ruby on Rails, GoLang,
-Kubernetes, Docker/Containers, Tilt, Nginx, GCP... and likely more.
+The main technologies I work with day-to-day include (but aren't limited to): Kubernetes, Terraform, ArgoCD, Kargo, GCP
+(GKE, CloudSQL, BigQuery, IAM), Postgres, GoLang, Bash, Docker/Containers, Tilt, Nginx, and Ruby/Rails—plus limited AWS
+and Azure where needed.
 
-My contributions to the open source realm are largely in Rust as those projects generally are targeting speed and memory
-optimizations.
+In recent years, I've been dedicated to DevOps/SRE - making and keeping developers efficient. Prior to this I was a
+hands-on product engineer building real B2C and B2B products. Productivity was and is about safety of people speaking up
+in teams. Productivity was and still is moving together towards the goals we set. I've practised TDD and made
+predictable changes to applications in my previous product engineering roles. Prior to 2020, I spent roughly eight years
+in the Salesforce ecosystem (six years full-time) and experimented with AWS serverless before making the jump to modern
+platform and backend engineering.
 
-I feel at home in both Typed and Untyped code bases - prefering typed if and when available.
+In my free time, I focus on writing Rust. It's a painful language to learn, but its stability and memory-safety
+gaurnatees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
+still works.
 
-Prior to 2020, I was writing code and developing on the Salesforce.com ecosystem for the better part of 8 years - 6 of
-which as a full time software engineer. I moved on from Salesforce development due to the strict structure enforced by
-working in that ecosystem, wanting to use more modern and exciting technologies. The main other technologies I was
-investing in at that time was Serverless Architecture, specifically AWS provided.
+### The AI statement
 
-Apart form the usual soft skills, I regularly:
+I'll skip the AI checkbox and talk about tangible use. I treat it like any other engineering tool:
 
-- Organise company internal tech talks, tech blogs etc
-- Present technical talks internally to the company
-- Present technical talks external to the company - e.g. meetups, mostly in Rust
-- Find ways to generate developer events such as Hackathons, etc
-- Activley promote and encourage remote/hybrid communication - mainly through the means of [new] slack channels,
-  organising and engaging with others in social events, and always hopping on calls to pair with people to solve issues
+- Pick the model for the task, not the most expensive default
+- Track spend, token usage, and keep on top of new models
+- Use open tooling like [**Crush**](https://github.com/charmbracelet/crush) (Charmbracelet) with open-weight providers
+  (e.g., **DeepInfra**)
+- Know how to wield it to speed things up without compromising quality
+- Quality is about a human being able to review the outputs
 
 ### Instruqt - Senior DevOps/SRE Engineer
 
 <div class="tenure" data-from="2024-05-01" data-to="Present">Amsterdam, NL — 2024-05-01 → Present</div>
 
-Current work place, contact me for info
+Operating in a two-person platform team supporting 14+ engineers, acting as an internal DevOps/SRE consultant to keep
+developers shipping safely and productively. Day-to-day is heavy on GitOps, Kubernetes, Terraform-everything, GCP
+(mainly: GKE, CloudSQL, BigQuery, IAM), AWS + Azure limited and where needed, a lot of YAML Engineering, and KISS Bash
+as needed. Plus, occasional contributions to the Go stack where sensible.
+
+Some core business orientated highlights:
+
+- Replaced legacy `kubectl set image` workflows with GitOps via ArgoCD across all services, and introduced Kargo for all
+  new microservice architecture (20+ micro services, 2 stages per service)
+- Shifted production deployments from manual, batched releases (often stacking 30+ changes over 2 weeks) to automated
+  multiple times a day releases. Resulted in improving engineer confidence, speeding up bug fixes, and reducing customer
+  impact of said bugs
+- Built the CI pipeline for a new Go monorepo (20+ services) while maintaining all other org-wide CI pipelines—combining
+  path filtering with `go mod tree` dependency-tree detection (with some pragmatic Bash) to only build and publish what
+  changed, keeping CI fast and costs under control
+- Upgraded a legacy Postgres 9.6 database, which was shared by many services, to a supported version. Unpicked years of
+  manual postgres roles and grants into a well-documented structure and used logical replication to execute the cutover
+  in 15 minutes during a 2-hour maintenance window—with rollbacks ready, none needed
+- Rebuilt observability practices (metrics, logging, and tracing) after previous knowledge left the business. Shifted
+  from muted, noisy alert channels—where customers would notify us of outages—to actionable Key Business Transaction
+  (KBT) alerting so the team catches product and feature level failures before customers do
+- Drove ongoing GCP and observability cost optimizations (e.g., metric tuning and right-sizing platform usage),
+  regularly shaving ~5% off the overall bill whilst the product was expanding
+
+I also like to create a positive developer culture, so there's a bunch of these:
+
+- Partnered with the office manager to launch "Firsty Thirsty Thursdays" to build some team bonding after years of WFH
+- Actively modelled psychological safety by asking the "dumb" questions in public, pushing back against imposter
+  syndrome and building an open culture of active contribution from all devs. If I don't know the answer, someone else
+  doesn't either
 
 ### Catawiki - Senior Software Engineer
 
@@ -146,19 +181,20 @@ can be provided on request.
 Here's some things that make me most productive:
 
 - Delivering value regularly (production at least every couple of days)
-- Having a peer(s) at the same technical level as me (I need some technical challenges)
+- Having peers at a strong technical level (I need real technical challenges)
 - Having a team that is proactively engaging and looking for things to do
 - Having good developer tooling - or at least letting me fix this for everyone
 - Having an open team environment, we are here to solve the same problems
-- Flat heirarchy - we're all flesh and bones
+- Flat hierarchy - we're all flesh and bones
 
-Also, in my free time I like to contribute back in the OSS space. My main focus is towards
-[Artichoke](https://www.artichokeruby.org/) - Building a Ruby interpreter in Rust 🦀.
+At home, I run a Raspberry Pi cluster managed with GitOps (ArgoCD and Kargo) to host self-hosted tools that give me more
+control over my own data. See [bramble](https://github.com/b-n/bramble) for the setup.
 
-Any present projects I'm working on can generally be found on my [Github](https://github.com/b-n). I'm probably playing
-with something simulation and/or data related.
+In the open-source space, I've historically spent time on projects like [Artichoke](https://www.artichokeruby.org/) (a
+Ruby interpreter in Rust), and you can see whatever I'm currently poking at on my [GitHub](https://github.com/b-n)
+(usually automation, infra, simulations, or data).
 
-And here's some presentations/talks I've done in recent times:
+Past talks (for posterity):
 
 - [Async Ruby](https://b-n.github.io/async-ruby) - August 2022
 - [What the WASM](https://b-n.github.io/what-the-wasm) - July 2022

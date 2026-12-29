@@ -39,49 +39,84 @@
 <section class="section-introduction">
 <h2>Introduction</h2>
 <p>Hoi 👋! I'm Ben!</p>
-<p>Software Engineer and Dev ex enthusiast by day, Rustacean 🦀 hacker by night.</p>
-<p>I like writing code, but I like optimizing developer work flows even more. I have a firm belief that a productive
-engineer has the right tools for the job, and those tools should help them to do the things they are paid to do. I also
-happen to enjoy giving back to the open source realm.</p>
-<p>I've worked on code bases of varying sizes and complexities, in the breadth of intertwined complex business logic with
-many compounding state machines, all the way to highly available micro services handling in the realms of 1000req/s. I
-always come back to finding ways to optimize work flows, and bringing engineers together in fun, new and creative ways
-to solve <del>problems</del> challenges.</p>
+<p>Senior DevOps/SRE Engineer and platform pragmatist by day, homelab &amp; Rustacean hacker 🦀 by night.</p>
+<p>I like writing YAML and Terraform (weird, I know), and I like systems that quietly patch their own holes and stay
+consistently reliable. Above all, I believe a productive engineer has the right tools for the job and that
+infrastructure should get out of the way so people can ship. Sharing what I know and treating everyone with respect is
+what I hold close to my heart.</p>
+<p>I've worked across the full spectrum of software: massive codebases and distributed monoliths through to microservices
+done &quot;okay&quot;. From sprawling state machines to services that just need to render a record from a DB. I work best at
+reducing friction, making failure modes obvious, and bringing engineers together in practical, creative ways to solve
+<del>problems</del> challenges.</p>
 <p>I am:</p>
 <ul>
 <li>Born in New Zealand 🇳🇿</li>
-<li>An EU permanent resident in The Netherlands 🇳🇱</li>
+<li>A citizen of The Netherlands 🇳🇱</li>
+<li>Pragmatic AI wielder—cost-aware, model-selective, not a token printer, and quality over slopity 🤖</li>
+<li>Pragmatist at heart 💝</li>
 <li>Open source enthusiast 🦄</li>
 <li>Knowledge and technology sponge 🧽</li>
-<li>A pragmatist at heart 💝</li>
 <li>Active team member, needing a collaborative environment to be the most effective 💹</li>
 </ul>
 <p>👇You'll find more about the things I've done and do below</p>
 </section>
 <section class="section-experience">
 <h2>Experience</h2>
-<p>The main technologies that I use daily (since 2020) include (but aren't limited to): Ruby, Ruby on Rails, GoLang,
-Kubernetes, Docker/Containers, Tilt, Nginx, GCP... and likely more.</p>
-<p>My contributions to the open source realm are largely in Rust as those projects generally are targeting speed and memory
-optimizations.</p>
-<p>I feel at home in both Typed and Untyped code bases - prefering typed if and when available.</p>
-<p>Prior to 2020, I was writing code and developing on the Salesforce.com ecosystem for the better part of 8 years - 6 of
-which as a full time software engineer. I moved on from Salesforce development due to the strict structure enforced by
-working in that ecosystem, wanting to use more modern and exciting technologies. The main other technologies I was
-investing in at that time was Serverless Architecture, specifically AWS provided.</p>
-<p>Apart form the usual soft skills, I regularly:</p>
+<p>The main technologies I work with day-to-day include (but aren't limited to): Kubernetes, Terraform, ArgoCD, Kargo, GCP
+(GKE, CloudSQL, BigQuery, IAM), Postgres, GoLang, Bash, Docker/Containers, Tilt, Nginx, and Ruby/Rails—plus limited AWS
+and Azure where needed.</p>
+<p>In recent years, I've been dedicated to DevOps/SRE - making and keeping developers efficient. Prior to this I was a
+hands-on product engineer building real B2C and B2B products. Productivity was and is about safety of people speaking up
+in teams. Productivity was and still is moving together towards the goals we set. I've practised TDD and made
+predictable changes to applications in my previous product engineering roles. Prior to 2020, I spent roughly eight years
+in the Salesforce ecosystem (six years full-time) and experimented with AWS serverless before making the jump to modern
+platform and backend engineering.</p>
+<p>In my free time, I focus on writing Rust. It's a painful language to learn, but its stability and memory-safety
+gaurnatees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
+still works.</p>
+<h3>The AI statement</h3>
+<p>I'll skip the AI checkbox and talk about tangible use. I treat it like any other engineering tool:</p>
 <ul>
-<li>Organise company internal tech talks, tech blogs etc</li>
-<li>Present technical talks internally to the company</li>
-<li>Present technical talks external to the company - e.g. meetups, mostly in Rust</li>
-<li>Find ways to generate developer events such as Hackathons, etc</li>
-<li>Activley promote and encourage remote/hybrid communication - mainly through the means of [new] slack channels,
-organising and engaging with others in social events, and always hopping on calls to pair with people to solve issues</li>
+<li>Pick the model for the task, not the most expensive default</li>
+<li>Track spend, token usage, and keep on top of new models</li>
+<li>Use open tooling like <a href="https://github.com/charmbracelet/crush"><strong>Crush</strong></a> (Charmbracelet) with open-weight providers
+(e.g., <strong>DeepInfra</strong>)</li>
+<li>Know how to wield it to speed things up without compromising quality</li>
+<li>Quality is about a human being able to review the outputs</li>
 </ul>
 <section class="section-instruqt">
 <h3>Instruqt - Senior DevOps/SRE Engineer</h3>
 <div class="tenure" data-from="2024-05-01" data-to="Present">Amsterdam, NL — 2024-05-01 → Present</div>
-<p>Current work place, contact me for info</p>
+<p>Operating in a two-person platform team supporting 14+ engineers, acting as an internal DevOps/SRE consultant to keep
+developers shipping safely and productively. Day-to-day is heavy on GitOps, Kubernetes, Terraform-everything, GCP
+(mainly: GKE, CloudSQL, BigQuery, IAM), AWS + Azure limited and where needed, a lot of YAML Engineering, and KISS Bash
+as needed. Plus, occasional contributions to the Go stack where sensible.</p>
+<p>Some core business orientated highlights:</p>
+<ul>
+<li>Replaced legacy <code>kubectl set image</code> workflows with GitOps via ArgoCD across all services, and introduced Kargo for all
+new microservice architecture (20+ micro services, 2 stages per service)</li>
+<li>Shifted production deployments from manual, batched releases (often stacking 30+ changes over 2 weeks) to automated
+multiple times a day releases. Resulted in improving engineer confidence, speeding up bug fixes, and reducing customer
+impact of said bugs</li>
+<li>Built the CI pipeline for a new Go monorepo (20+ services) while maintaining all other org-wide CI pipelines—combining
+path filtering with <code>go mod tree</code> dependency-tree detection (with some pragmatic Bash) to only build and publish what
+changed, keeping CI fast and costs under control</li>
+<li>Upgraded a legacy Postgres 9.6 database, which was shared by many services, to a supported version. Unpicked years of
+manual postgres roles and grants into a well-documented structure and used logical replication to execute the cutover
+in 15 minutes during a 2-hour maintenance window—with rollbacks ready, none needed</li>
+<li>Rebuilt observability practices (metrics, logging, and tracing) after previous knowledge left the business. Shifted
+from muted, noisy alert channels—where customers would notify us of outages—to actionable Key Business Transaction
+(KBT) alerting so the team catches product and feature level failures before customers do</li>
+<li>Drove ongoing GCP and observability cost optimizations (e.g., metric tuning and right-sizing platform usage),
+regularly shaving ~5% off the overall bill whilst the product was expanding</li>
+</ul>
+<p>I also like to create a positive developer culture, so there's a bunch of these:</p>
+<ul>
+<li>Partnered with the office manager to launch &quot;Firsty Thirsty Thursdays&quot; to build some team bonding after years of WFH</li>
+<li>Actively modelled psychological safety by asking the &quot;dumb&quot; questions in public, pushing back against imposter
+syndrome and building an open culture of active contribution from all devs. If I don't know the answer, someone else
+doesn't either</li>
+</ul>
 </section>
 <section class="section-catawiki">
 <h3>Catawiki - Senior Software Engineer</h3>
@@ -169,17 +204,18 @@ can be provided on request.</p>
 <p>Here's some things that make me most productive:</p>
 <ul>
 <li>Delivering value regularly (production at least every couple of days)</li>
-<li>Having a peer(s) at the same technical level as me (I need some technical challenges)</li>
+<li>Having peers at a strong technical level (I need real technical challenges)</li>
 <li>Having a team that is proactively engaging and looking for things to do</li>
 <li>Having good developer tooling - or at least letting me fix this for everyone</li>
 <li>Having an open team environment, we are here to solve the same problems</li>
-<li>Flat heirarchy - we're all flesh and bones</li>
+<li>Flat hierarchy - we're all flesh and bones</li>
 </ul>
-<p>Also, in my free time I like to contribute back in the OSS space. My main focus is towards
-<a href="https://www.artichokeruby.org/">Artichoke</a> - Building a Ruby interpreter in Rust 🦀.</p>
-<p>Any present projects I'm working on can generally be found on my <a href="https://github.com/b-n">Github</a>. I'm probably playing
-with something simulation and/or data related.</p>
-<p>And here's some presentations/talks I've done in recent times:</p>
+<p>At home, I run a Raspberry Pi cluster managed with GitOps (ArgoCD and Kargo) to host self-hosted tools that give me more
+control over my own data. See <a href="https://github.com/b-n/bramble">bramble</a> for the setup.</p>
+<p>In the open-source space, I've historically spent time on projects like <a href="https://www.artichokeruby.org/">Artichoke</a> (a
+Ruby interpreter in Rust), and you can see whatever I'm currently poking at on my <a href="https://github.com/b-n">GitHub</a>
+(usually automation, infra, simulations, or data).</p>
+<p>Past talks (for posterity):</p>
 <ul>
 <li><a href="https://b-n.github.io/async-ruby">Async Ruby</a> - August 2022</li>
 <li><a href="https://b-n.github.io/what-the-wasm">What the WASM</a> - July 2022</li>
