@@ -25,7 +25,12 @@ In the open-source space, I've historically spent time on projects like [Articho
 Ruby interpreter in Rust), and you can see whatever I'm currently poking at on my [GitHub](https://github.com/b-n)
 (usually automation, infra, simulations, or data).
 
-Past talks (for posterity):
+Links to things I do:
 
-- [Async Ruby](https://b-n.github.io/async-ruby) - August 2022
-- [What the WASM](https://b-n.github.io/what-the-wasm) - July 2022
+- [bramble](https://github.com/b-n/bramble) - My ongoing home-lab kubernetes setup
+- [m7s](https://github.com/b-n/m7s) - A labour of love k8s manifests TUI editor
+- [awt](https://github.com/b-n/awt) - Call center simulation that one day might be a game
+- [pingora-training](https://github.com/b-n/pingora-training) - Meetup Code along - May 2025
+- [demystifying-unicode](https://github.com/b-n/demystifying-unicode) - Meetup talk - Aug 2023
+- [Async Ruby](https://b-n.github.io/async-ruby) - Meetup talk - August 2022
+- [What the WASM](https://b-n.github.io/what-the-wasm) - Meetup talk - July 2022

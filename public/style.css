@@ -139,3 +139,9 @@ li {
     grid-template-columns: 7.295% minmax(0, 1fr) 16.312%;
   }
 }
+
+@media screen {
+  .only-print {
+    display: none;
+  }
+}
