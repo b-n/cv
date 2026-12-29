@@ -40,7 +40,7 @@ in the Salesforce ecosystem (six years full-time) and experimented with AWS serv
 platform and backend engineering.
 
 In my free time, I focus on writing Rust. It's a painful language to learn, but its stability and memory-safety
-gaurnatees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
+guarantees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
 still works.
 
 ### The AI statement
@@ -66,7 +66,7 @@ as needed. Plus, occasional contributions to the Go stack where sensible.
 Some core business orientated highlights:
 
 - Replaced legacy `kubectl set image` workflows with GitOps via ArgoCD across all services, and introduced Kargo for all
-  new microservice architecture (20+ micro services, 2 stages per service)
+  new microservice architecture (20+ microservices, 2 stages per service)
 - Shifted production deployments from manual, batched releases (often stacking 30+ changes over 2 weeks) to automated
   multiple times a day releases. Resulted in improving engineer confidence, speeding up bug fixes, and reducing customer
   impact of said bugs
@@ -178,7 +178,7 @@ can be provided on request.
 
 🤞The above gave most of the answers. If you're here, you want to know more.
 
-Here's some things that make me most productive:
+Here are some things that make me most productive:
 
 - Delivering value regularly (production at least every couple of days)
 - Having peers at a strong technical level (I need real technical challenges)
