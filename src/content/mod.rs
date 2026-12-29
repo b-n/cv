@@ -5,6 +5,7 @@ use frontmatter::ContentType;
 
 mod frontmatter;
 mod section;
+mod utils;
 
 pub use section::Section;
 

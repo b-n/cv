@@ -2,6 +2,7 @@ use std::path::{Path, PathBuf};
 
 use super::frontmatter::{self, ChildOrder, Frontmatter};
 
+use super::utils::strip_tags;
 use super::{markdown_files, read, sort_by_prefix};
 
 #[derive(Debug)]
@@ -51,7 +52,7 @@ impl Section {
     }
 
     pub fn push_markdown(&self, buf: &mut String) {
-        push_block(buf, &self.body);
+        push_block(buf, &strip_tags(&self.body, &self.source));
         for child in &self.children {
             child.push_markdown(buf);
         }
