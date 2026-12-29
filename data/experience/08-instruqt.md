@@ -15,7 +15,7 @@ as needed. Plus, occasional contributions to the Go stack where sensible.
 Some core business orientated highlights:
 
 - Replaced legacy `kubectl set image` workflows with GitOps via ArgoCD across all services, and introduced Kargo for all
-  new microservice architecture (20+ micro services, 2 stages per service)
+  new microservice architecture (20+ microservices, 2 stages per service)
 - Shifted production deployments from manual, batched releases (often stacking 30+ changes over 2 weeks) to automated
   multiple times a day releases. Resulted in improving engineer confidence, speeding up bug fixes, and reducing customer
   impact of said bugs

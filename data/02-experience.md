@@ -21,7 +21,7 @@ in the Salesforce ecosystem (six years full-time) and experimented with AWS serv
 platform and backend engineering.
 
 In my free time, I focus on writing Rust. It's a painful language to learn, but its stability and memory-safety
-gaurnatees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
+guarantees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
 still works.
 
 ### The AI statement

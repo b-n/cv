@@ -9,7 +9,7 @@ background_color: "#f6fef9"
 
 🤞The above gave most of the answers. If you're here, you want to know more.
 
-Here's some things that make me most productive:
+Here are some things that make me most productive:
 
 - Delivering value regularly (production at least every couple of days)
 - Having peers at a strong technical level (I need real technical challenges)
