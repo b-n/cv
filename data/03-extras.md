@@ -12,20 +12,20 @@ background_color: "#f6fef9"
 Here's some things that make me most productive:
 
 - Delivering value regularly (production at least every couple of days)
-- Having a peer(s) at the same technical level as me (I need some technical challenges)
+- Having peers at a strong technical level (I need real technical challenges)
 - Having a team that is proactively engaging and looking for things to do
 - Having good developer tooling - or at least letting me fix this for everyone
 - Having an open team environment, we are here to solve the same problems
-- Flat heirarchy - we're all flesh and bones
+- Flat hierarchy - we're all flesh and bones
 
-Also, in my free time I like to contribute back in the OSS space. My main focus is towards
-[Artichoke](https://www.artichokeruby.org/) - Building a Ruby interpreter in Rust 🦀.
+At home, I run a Raspberry Pi cluster managed with GitOps (ArgoCD and Kargo) to host self-hosted tools that give me more
+control over my own data. See [bramble](https://github.com/b-n/bramble) for the setup.
 
-Any present projects I'm working on can generally be found on my [Github](https://github.com/b-n). I'm probably playing
-with something simulation and/or data related.
+In the open-source space, I've historically spent time on projects like [Artichoke](https://www.artichokeruby.org/) (a
+Ruby interpreter in Rust), and you can see whatever I'm currently poking at on my [GitHub](https://github.com/b-n)
+(usually automation, infra, simulations, or data).
 
-And here's some presentations/talks I've done in recent times:
+Past talks (for posterity):
 
 - [Async Ruby](https://b-n.github.io/async-ruby) - August 2022
 - [What the WASM](https://b-n.github.io/what-the-wasm) - July 2022
-

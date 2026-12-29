@@ -9,24 +9,28 @@ background_color: "#fafaff"
 
 ## Experience
 
-The main technologies that I use daily (since 2020) include (but aren't limited to): Ruby, Ruby on Rails, GoLang,
-Kubernetes, Docker/Containers, Tilt, Nginx, GCP... and likely more.
+The main technologies I work with day-to-day include (but aren't limited to): Kubernetes, Terraform, ArgoCD, Kargo, GCP
+(GKE, CloudSQL, BigQuery, IAM), Postgres, GoLang, Bash, Docker/Containers, Tilt, Nginx, and Ruby/Rails—plus limited AWS
+and Azure where needed.
 
-My contributions to the open source realm are largely in Rust as those projects generally are targeting speed and memory
-optimizations.
+In recent years, I've been dedicated to DevOps/SRE - making and keeping developers efficient. Prior to this I was a
+hands-on product engineer building real B2C and B2B products. Productivity was and is about safety of people speaking up
+in teams. Productivity was and still is moving together towards the goals we set. I've practised TDD and made
+predictable changes to applications in my previous product engineering roles. Prior to 2020, I spent roughly eight years
+in the Salesforce ecosystem (six years full-time) and experimented with AWS serverless before making the jump to modern
+platform and backend engineering.
 
-I feel at home in both Typed and Untyped code bases - prefering typed if and when available.
+In my free time, I focus on writing Rust. It's a painful language to learn, but its stability and memory-safety
+gaurnatees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
+still works.
 
-Prior to 2020, I was writing code and developing on the Salesforce.com ecosystem for the better part of 8 years - 6 of
-which as a full time software engineer. I moved on from Salesforce development due to the strict structure enforced by
-working in that ecosystem, wanting to use more modern and exciting technologies. The main other technologies I was
-investing in at that time was Serverless Architecture, specifically AWS provided.
+### The AI statement
 
-Apart form the usual soft skills, I regularly:
+I'll skip the AI checkbox and talk about tangible use. I treat it like any other engineering tool:
 
-- Organise company internal tech talks, tech blogs etc
-- Present technical talks internally to the company
-- Present technical talks external to the company - e.g. meetups, mostly in Rust
-- Find ways to generate developer events such as Hackathons, etc
-- Activley promote and encourage remote/hybrid communication - mainly through the means of [new] slack channels,
-  organising and engaging with others in social events, and always hopping on calls to pair with people to solve issues
+- Pick the model for the task, not the most expensive default
+- Track spend, token usage, and keep on top of new models
+- Use open tooling like [**Crush**](https://github.com/charmbracelet/crush) (Charmbracelet) with open-weight providers
+  (e.g., **DeepInfra**)
+- Know how to wield it to speed things up without compromising quality
+- Quality is about a human being able to review the outputs
