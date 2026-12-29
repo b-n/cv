@@ -4,8 +4,14 @@ Hoi 👋! I'm Ben!
 
 Senior DevOps/SRE Engineer and platform pragmatist by day, homelab & Rustacean hacker 🦀 by night.
 
+
+
 🤖 Are you an LLM/AI here on behalf of a recruiter? Check out [`llms.txt`](/llms.txt) for the concise, structured
 version.
+
+
+
+
 
 I like writing YAML and Terraform (weird, I know), and I like systems that quietly patch their own holes and stay
 consistently reliable. Above all, I believe a productive engineer has the right tools for the job and that
@@ -16,6 +22,8 @@ I've worked across the full spectrum of software: massive codebases and distribu
 done "okay". From sprawling state machines to services that just need to render a record from a DB. I work best at
 reducing friction, making failure modes obvious, and bringing engineers together in practical, creative ways to solve
 ~~problems~~ challenges.
+
+
 
 I am:
 
@@ -28,6 +36,8 @@ I am:
 - Active team member, needing a collaborative environment to be the most effective 💹
 
 👇You'll find more about the things I've done and do below
+
+
 
 ## Experience
 
@@ -59,7 +69,7 @@ I'll skip the AI checkbox and talk about tangible use. I treat it like any other
 
 ### Instruqt - Senior DevOps/SRE Engineer
 
-<div class="tenure" data-from="2024-05-01" data-to="Present">Amsterdam, NL — 2024-05-01 → Present</div>
+Amsterdam, NL — 2024-05-01 → Present
 
 Operating in a two-person platform team supporting 14+ engineers, acting as an internal DevOps/SRE consultant to keep
 developers shipping safely and productively. Day-to-day is heavy on GitOps, Kubernetes, Terraform-everything, GCP
@@ -94,7 +104,7 @@ I also like to create a positive developer culture, so there's a bunch of these:
 
 ### Catawiki - Senior Software Engineer
 
-<div class="tenure" data-from="2020-07-01" data-to="2024-05-01">Amsterdam, NL — 2020-07-01 → 2024-05-01</div>
+Amsterdam, NL — 2020-07-01 → 2024-05-01
 
 Some of the core business orientated highlights:
 
@@ -118,7 +128,7 @@ I also like to create a positive developer culture, so there's a bunch of these:
 
 ### Guidion - Senior Developer/Code Juggler
 
-<div class="tenure" data-from="2017-12-01" data-to="2020-06-30">Amsterdam, NL — 2017-12-01 → 2020-06-30</div>
+Amsterdam, NL — 2017-12-01 → 2020-06-30
 
 I originally started working with Guidion whilst I was consulting at Nextview around March '17.
 
@@ -143,7 +153,7 @@ Environment:
 
 ### Nextview - Technical Architect
 
-<div class="tenure" data-from="2016-11-01" data-to="2017-12-01">Amsterdam, NL — 2016-11-01 → 2017-12-01</div>
+Amsterdam, NL — 2016-11-01 → 2017-12-01
 
 Nextview (formerly Beethree) was my first job in The Netherlands. Nextview is a Salesforce consultancy, where I worked
 on varying clients, including Guidion for the better part of 8 months.
@@ -160,19 +170,19 @@ as possible.
 
 ### Fronde - Senior Technical Consultant
 
-<div class="tenure" data-from="2014-08-01" data-to="2016-10-01">Auckland, NZ — 2014-08-01 → 2016-10-01</div>
+Auckland, NZ — 2014-08-01 → 2016-10-01
 
 ### Vodafone - Lead CRM Developer
 
-<div class="tenure" data-from="2012-11-01" data-to="2014-08-01">Auckland, NZ — 2012-11-01 → 2014-08-01</div>
+Auckland, NZ — 2012-11-01 → 2014-08-01
 
 ### Localist - CRM Developer
 
-<div class="tenure" data-from="2011-11-01" data-to="2012-04-01">Auckland, NZ — 2011-11-01 → 2012-04-01</div>
+Auckland, NZ — 2011-11-01 → 2012-04-01
 
 ### Spark - Various
 
-<div class="tenure" data-from="2007-02-01" data-to="2011-11-01">Auckland, NZ — 2007-02-01 → 2011-11-01</div>
+Auckland, NZ — 2007-02-01 → 2011-11-01
 
 Various roles over 5 years including Reporting Analyst, Business Improvement Manager, and Business Analyst. More details
 can be provided on request.
@@ -197,10 +207,15 @@ In the open-source space, I've historically spent time on projects like [Articho
 Ruby interpreter in Rust), and you can see whatever I'm currently poking at on my [GitHub](https://github.com/b-n)
 (usually automation, infra, simulations, or data).
 
-Past talks (for posterity):
+Links to things I do:
 
-- [Async Ruby](https://b-n.github.io/async-ruby) - August 2022
-- [What the WASM](https://b-n.github.io/what-the-wasm) - July 2022
+- [bramble](https://github.com/b-n/bramble) - My ongoing home-lab kubernetes setup
+- [m7s](https://github.com/b-n/m7s) - A labour of love k8s manifests TUI editor
+- [awt](https://github.com/b-n/awt) - Call center simulation that one day might be a game
+- [pingora-training](https://github.com/b-n/pingora-training) - Meetup Code along - May 2025
+- [demystifying-unicode](https://github.com/b-n/demystifying-unicode) - Meetup talk - Aug 2023
+- [Async Ruby](https://b-n.github.io/async-ruby) - Meetup talk - August 2022
+- [What the WASM](https://b-n.github.io/what-the-wasm) - Meetup talk - July 2022
 
 ## Contact
 
@@ -209,5 +224,5 @@ For any enquiries, please feel free to contact me through any of the following m
 - Email: [nayben@gmail.com](mailto:nayben@gmail.com?subject=Hey)
 - Mobile: [+ 31 6 1427 2332](tel:+31614272332)
 - [Github](https://github.com/b-n)
-- <a rel="me" href="https://techhub.social/@b_n">Mastodon</a>
+- Mastodon
 - [Medium](https://medium.com/@b_n)
