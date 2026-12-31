@@ -24,7 +24,7 @@ In my free time, I focus on writing Rust. It's a painful language to learn, but 
 guarantees have proven over time to be a reliable language. I can look back at code from years ago, and trust that it
 still works.
 
-### The AI statement
+**The AI statement**
 
 I'll skip the AI checkbox and talk about tangible use. I treat it like any other engineering tool:
 
